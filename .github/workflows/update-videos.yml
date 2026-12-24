@@ -1,8 +1,9 @@
 name: Atualizar vídeos do YouTube
 
 on:
-  schedule:
-    - cron: '30 7 * * 0'   # domingo, 04:30 (Brasília)
+  # atualização semanal desligada em 24/12/2026. Para religar, volte com:
+  # schedule:
+  #   - cron: '30 7 * * 0'   # domingo, 04:30 (Brasília)
   workflow_dispatch:
 
 permissions:
