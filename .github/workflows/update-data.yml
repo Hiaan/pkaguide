@@ -1,8 +1,9 @@
 name: Atualizar dados da planilha
 
 on:
-  schedule:
-    - cron: '0 9 * * *'   # todo dia 06:00 (Brasília)
+  # atualização diária desligada em 24/12/2026 (para religar, volte com:
+  # schedule:
+  #   - cron: '0 9 * * *'   # todo dia 06:00 (Brasília)
   workflow_dispatch:
 
 permissions:
